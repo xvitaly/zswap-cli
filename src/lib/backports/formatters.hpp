@@ -9,7 +9,8 @@
 
 /**
  * @file backports/formatters.hpp
- * Contains custom formatters for various classes.
+ * Contains backports of formatters for various classes from later
+ * versions of the C++ standard.
 */
 
 #include <filesystem>
