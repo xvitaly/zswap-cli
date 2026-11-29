@@ -8,8 +8,9 @@
 #define FORMATTERS_HPP
 
 /**
- * @file templates/formatters.hpp
- * Contains custom formatters for various classes.
+ * @file backports/formatters.hpp
+ * Contains backports of formatters for various classes from later
+ * versions of the C++ standard.
 */
 
 #include <filesystem>

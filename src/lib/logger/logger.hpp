@@ -23,7 +23,7 @@
 namespace Logger
 {
     /**
-     * Logs an error.
+     * Logs an error with the \[\!\] symbolic prefix.
      * @param args Messages for the log.
     */
     template<typename... Args>
@@ -34,7 +34,7 @@ namespace Logger
     }
 
     /**
-     * Logs a failure.
+     * Logs a failure with the \[\-\] symbolic prefix.
      * @param args Messages for the log.
      */
     template<typename... Args>
@@ -45,7 +45,7 @@ namespace Logger
     }
 
     /**
-     * Logs an informational message.
+     * Logs an informational message with the \[\*\] symbolic prefix.
      * @param args Messages for the log.
     */
     template<typename... Args>
@@ -56,7 +56,7 @@ namespace Logger
     }
 
     /**
-     * Logs a successful result.
+     * Logs a successful result with the \[\+\] symbolic prefix.
      * @param args Messages for the log.
     */
     template<typename... Args>
@@ -77,7 +77,8 @@ namespace Logger
     }
 
     /**
-     * Logs a tuple.
+     * Logs a tuple without any symbolic prefixes in a
+     * special "name: value" format.
      * @param name Name for the log.
      * @param value Value for the log.
      */
