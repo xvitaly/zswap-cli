@@ -11,6 +11,12 @@
  * @file backports/formatters.hpp
  * Contains backports of formatters for various classes from later
  * versions of the C++ standard.
+ *
+ * Attention! Some linters may issue warnings regarding this file due
+ * to a modification of the STL namespace. This is not an error, and
+ * no fix is ​​required, as it contains only the necessary backports
+ * and will be removed when transitioning to the next version of the
+ * C++ standard.
 */
 
 #include <filesystem>

@@ -30,7 +30,8 @@ namespace Logger
     void Error(const Args&... args)
     {
         std::cerr << "[!] ";
-        (std::cerr << ... << args) << std::endl;
+        (std::cerr << ... << args);
+        std::cerr << std::endl;
     }
 
     /**
@@ -41,7 +42,8 @@ namespace Logger
     void Failure(const Args&... args)
     {
         std::cerr << "[-] ";
-        (std::cerr << ... << args) << std::endl;
+        (std::cerr << ... << args);
+        std::cerr << std::endl;
     }
 
     /**
@@ -52,7 +54,8 @@ namespace Logger
     void Info(const Args&... args)
     {
         std::cout << "[*] ";
-        (std::cout << ... << args) << std::endl;
+        (std::cout << ... << args);
+        std::cout << std::endl;
     }
 
     /**
@@ -63,7 +66,8 @@ namespace Logger
     void Success(const Args&... args)
     {
         std::cout << "[+] ";
-        (std::cout << ... << args) << std::endl;
+        (std::cout << ... << args);
+        std::cout << std::endl;
     }
 
     /**
@@ -73,7 +77,8 @@ namespace Logger
     template<typename... Args>
     void Message(const Args&... args)
     {
-        (std::cout << ... << args) << std::endl;
+        (std::cout << ... << args);
+        std::cout << std::endl;
     }
 
     /**
