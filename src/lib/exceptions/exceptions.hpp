@@ -83,7 +83,7 @@ namespace Exceptions
     };
 
     /**
-     * Class for the "virtual file system access failure" exception type.
+     * Class for the "Virtual file system access failure" exception type.
      */
     class VFSAccessFailure : public std::runtime_error
     {
