@@ -92,7 +92,7 @@ namespace Exceptions
     };
 
     /**
-     * Class for the "no super-user privileges" exception type.
+     * Class for the "No super-user privileges" exception type.
      */
     class NoPrivileges : public std::runtime_error
     {
