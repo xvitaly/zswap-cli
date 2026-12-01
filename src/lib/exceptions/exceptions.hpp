@@ -101,7 +101,7 @@ namespace Exceptions
     };
 
     /**
-     * Class for the "empty pool" exception type.
+     * Class for the "Empty pool" exception type.
      */
     class EmptyPool : public std::runtime_error
     {
