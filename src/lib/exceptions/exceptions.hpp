@@ -83,7 +83,7 @@ namespace Exceptions
     };
 
     /**
-     * Class for the "virtual file system access failure" exception type.
+     * Class for the "Virtual file system access failure" exception type.
      */
     class VFSAccessFailure : public std::runtime_error
     {
@@ -92,7 +92,7 @@ namespace Exceptions
     };
 
     /**
-     * Class for the "no super-user privileges" exception type.
+     * Class for the "No super-user privileges" exception type.
      */
     class NoPrivileges : public std::runtime_error
     {
@@ -101,7 +101,7 @@ namespace Exceptions
     };
 
     /**
-     * Class for the "empty pool" exception type.
+     * Class for the "Empty pool" exception type.
      */
     class EmptyPool : public std::runtime_error
     {
